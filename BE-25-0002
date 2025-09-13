@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate Verification - Besla Education</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f9;
+margin: 0;
+padding: 0;
+}
+.container {
+max-width: 600px;
+margin: 50px auto;
+background: #fff;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+text-align: center;
+}
+h1 {
+color: #003366;
+}
+.verified {
+color: green;
+font-weight: bold;
+}
+.details {
+text-align: left;
+margin-top: 20px;
+border-top: 1px solid #ddd;
+padding-top: 20px;
+}
+.footer {
+margin-top: 40px;
+font-size: 14px;
+color: #666;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Certificate Verification</h1>
+<p class="verified">✅ This certificate is valid</p>
+
+
+<div class="details">
+<p><strong>Certificate ID:</strong> BE-25-0002</p>
+<p><strong>Name:</strong> Marwan Hazhar Mohammed</p>
+<p><strong>Course:</strong> Online English Language Course – Level 1 (CEFR A1)</p>
+<p><strong>Date of Completion:</strong> June 1, 2025</p>
+<p><strong>Issued by:</strong> Besla Education</p>
+</div>
+
+
+<div class="footer">
+© 2025 Besla Education | www.beslaeducation.org
+</div>
+</div>
+</body>
+</html>
